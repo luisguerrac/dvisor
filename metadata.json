@@ -1,0 +1,5 @@
+{
+  "name": "Visor PDF con IA",
+  "description": "Un visor de PDF inteligente que utiliza IA para ayudarte a resumir, hacer preguntas y extraer información clave de tus documentos.",
+  "requestFramePermissions": []
+}
